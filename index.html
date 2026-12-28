@@ -13,7 +13,7 @@ html{scroll-behavior:smooth}
 body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 15% -5%,rgba(56,189,248,.16),transparent 60%),radial-gradient(800px 500px at 90% 10%,rgba(45,212,191,.12),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(99,102,241,.14),transparent 60%);pointer-events:none;z-index:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 40px;position:relative;z-index:1}
-nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;position:sticky;top:0;background:linear-gradient(rgba(11,16,32,.92),rgba(11,16,32,.55));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(56,189,248,.14);z-index:10;margin:0 -40px;padding-left:40px;padding-right:40px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:sticky;top:0;z-index:10;background:transparent}
 .logo{font-weight:800;font-size:1.15rem}.logo span{color:var(--teal)}
 nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:.95rem;transition:color .2s}
 nav a:hover{color:var(--accent)}
@@ -68,7 +68,7 @@ h2{font-size:2rem;margin-bottom:10px}h2 span{color:var(--teal)}
 .step h3{margin:10px 0 8px}.step p{color:var(--muted);font-size:.95rem}
 .timeline{display:grid;gap:0}
 .job{display:grid;grid-template-columns:220px 1fr;gap:36px;padding:28px 0;border-bottom:1px solid var(--line)}
-@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}.wrap{padding:0 20px}nav{flex-wrap:wrap;gap:10px;margin:0 -20px;padding-left:20px;padding-right:20px}nav a{margin-left:14px;font-size:.88rem}.case{padding:26px}.hero{padding:48px 0 36px}}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}.wrap{padding:0 20px}nav{flex-wrap:wrap;gap:10px}nav a{margin-left:14px;font-size:.88rem}.case{padding:26px}.hero{padding:48px 0 36px}}
 .job .when{color:var(--teal);font-weight:700;font-size:.95rem}
 .job h3{font-size:1.25rem}.job .where{color:var(--indigo)}
 .job p{color:var(--muted);max-width:780px;margin-top:6px}
