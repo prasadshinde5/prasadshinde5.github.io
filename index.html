@@ -3,94 +3,189 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prasad Shinde — PM by trade, builder by habit</title>
-<meta name="description" content="Prasad Shinde: product manager turning ambiguous problems into clear requirements, strategy, and products people trust. Products, data, and agents with guardrails.">
+<title>Prasad Shinde — Product Manager</title>
+<meta name="description" content="Prasad Shinde, product manager. PM by trade, builder by habit — products, data, and agents with guardrails.">
 <style>
-:root{--bg:#0b1020;--bg2:#101a33;--card:#111c36;--line:#22335c;--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--teal:#2dd4bf;--indigo:#a5b4fc}
+:root{--bg:#0b1020;--card:#101a33;--card2:#0e1730;--line:#22335c;--text:#f1f5f9;--muted:#9fb0c9;--accent:#38bdf8;--teal:#2dd4bf;--indigo:#a5b4fc}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:linear-gradient(135deg,var(--bg),var(--bg2) 55%,#0a2e35);color:var(--text);line-height:1.6;min-height:100vh}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.logo{font-weight:700;font-size:1.1rem}.logo span{color:var(--teal)}
-nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.95rem}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 15% -5%,rgba(56,189,248,.16),transparent 60%),radial-gradient(800px 500px at 90% 10%,rgba(45,212,191,.12),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(99,102,241,.14),transparent 60%);pointer-events:none;z-index:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px;position:relative;z-index:1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;position:sticky;top:0;background:rgba(11,16,32,.82);backdrop-filter:blur(10px);z-index:10}
+.logo{font-weight:800;font-size:1.15rem}.logo span{color:var(--teal)}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:.95rem;transition:color .2s}
 nav a:hover{color:var(--accent)}
-.hero{padding:64px 0 48px}
-.gate{display:flex;align-items:center;gap:14px;margin-bottom:26px}
-.post{width:5px;height:64px;border-radius:3px;background:linear-gradient(var(--accent),var(--teal))}
-.dot{width:26px;height:26px;border:5px solid var(--teal);border-radius:50%;position:relative;animation:pulse 3s ease-in-out infinite}
-.dot::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--accent)}
-@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.55}}
-h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.12}
-.tag{font-size:clamp(1.15rem,3vw,1.5rem);color:var(--indigo);margin:14px 0 18px}
-.sub{color:var(--muted);max-width:640px}
-.bar{width:180px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--teal));margin-top:30px;animation:breathe 6s ease-in-out infinite}
-@keyframes breathe{0%,100%{width:180px}50%{width:260px}}
-.cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.hero{padding:84px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;color:var(--teal);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(2.8rem,6vw,4.6rem);line-height:1.05;font-weight:800}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:clamp(1.2rem,2.6vw,1.55rem);color:var(--indigo);margin:20px 0 16px}
+.sub{color:var(--muted);max-width:620px;font-size:1.05rem}
+.cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.96rem;transition:transform .2s,box-shadow .2s}
 .btn.primary{background:linear-gradient(90deg,var(--accent),var(--teal));color:#06202b}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(45,212,191,.35)}
 .btn.ghost{border:1px solid var(--line);color:var(--text)}
-.btn.ghost:hover{border-color:var(--accent)}
-section{padding:40px 0}
-h2{font-size:1.6rem;margin-bottom:22px}h2 span{color:var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,transform .2s}
-.card:hover{border-color:var(--accent);transform:translateY(-3px)}
-.card h3{font-size:1.15rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.card .meta{margin-top:14px;font-size:.85rem;color:var(--indigo)}
-.card a{color:var(--accent);text-decoration:none;font-weight:600;font-size:.9rem}
-.timeline{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:28px}
-.job{position:relative}
-.job::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal)}
-.job h3{font-size:1.1rem}.job .where{color:var(--indigo);font-size:.95rem}
-.job .when{color:var(--muted);font-size:.88rem;margin-bottom:6px}
-.job p{color:var(--muted);font-size:.96rem;max-width:680px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:.9rem;color:var(--muted)}
-footer{padding:44px 0 56px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line);margin-top:24px}
+.btn.ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
+.gatecard{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
+.gate{display:flex;align-items:center;justify-content:center;gap:20px;margin:10px 0 22px}
+.post{width:6px;height:110px;border-radius:3px;background:linear-gradient(var(--accent),var(--teal))}
+.dot{width:42px;height:42px;border:6px solid var(--teal);border-radius:50%;position:relative;animation:pulse 3s ease-in-out infinite}
+.dot::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--accent)}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.2);opacity:.55}}
+.gatecard h3{font-size:1.15rem;margin-bottom:8px}
+.gatecard p{color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:10px 0 30px}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;text-align:center}
+.stat b{font-size:2.1rem;background:linear-gradient(90deg,var(--accent),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:26px 0 6px;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 30s linear infinite;color:var(--muted);font-weight:600;letter-spacing:.06em}
+.marquee b{color:var(--teal);margin:0 18px}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:56px 0}
+h2{font-size:2rem;margin-bottom:10px}h2 span{color:var(--teal)}
+.lede{color:var(--muted);max-width:720px;margin-bottom:34px}
+.cases{display:grid;gap:22px}
+.case{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:20px;padding:36px;display:grid;grid-template-columns:.9fr 1.6fr;gap:40px;transition:border-color .25s,transform .25s}
+.case:hover{border-color:var(--accent);transform:translateY(-3px)}
+@media(max-width:860px){.case{grid-template-columns:1fr}}
+.case .kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;color:var(--teal);font-weight:700}
+.case h3{font-size:1.7rem;margin:8px 0 10px}
+.case .result{font-size:1.05rem;color:var(--indigo);font-weight:700}
+.case .links{margin-top:18px}.case .links a{color:var(--accent);text-decoration:none;font-weight:700;margin-right:18px}
+.case dl{display:grid;gap:16px}
+.case dt{font-weight:800;color:var(--text);font-size:.92rem;letter-spacing:.04em;text-transform:uppercase}
+.case dd{color:var(--muted);font-size:.98rem;margin-top:2px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--teal);transform:translateY(-3px)}
+.step .n{font-size:2rem;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--teal)}
+.step h3{margin:10px 0 8px}.step p{color:var(--muted);font-size:.95rem}
+.timeline{display:grid;gap:0}
+.job{display:grid;grid-template-columns:220px 1fr;gap:36px;padding:28px 0;border-bottom:1px solid var(--line)}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
+.job .when{color:var(--teal);font-weight:700;font-size:.95rem}
+.job h3{font-size:1.25rem}.job .where{color:var(--indigo)}
+.job p{color:var(--muted);max-width:780px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:11px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:8px 17px;font-size:.92rem;color:var(--muted);transition:all .2s}
+.chip:hover{border-color:var(--teal);color:var(--text);transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+footer{padding:52px 0 64px;border-top:1px solid var(--line);color:var(--muted)}
 footer a{color:var(--accent);text-decoration:none}
+.bigcta{text-align:center;padding:70px 0}
+.bigcta h2{font-size:clamp(2rem,5vw,3.2rem)}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav>
   <div class="logo">Prasad<span>.</span>Shinde</div>
-  <div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="mailto:prasadshinde5@gmail.com">Contact</a></div>
+  <div><a href="#work">Case studies</a><a href="#how">How I work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="mailto:prasadshinde5@gmail.com">Contact</a></div>
 </nav>
 
 <header class="hero">
-  <div class="gate"><div class="post"></div><div class="dot"></div><div class="post"></div></div>
-  <h1>PM by trade,<br>builder by habit.</h1>
-  <p class="tag">Products, data, and agents with guardrails.</p>
-  <p class="sub">I turn ambiguous problems into clear requirements, strategy documents, and cross-functional alignment — the PRDs and user stories that drive execution — and use data and competitive research to inform roadmap decisions. When a claim needs proof, I build it myself.</p>
-  <div class="bar"></div>
-  <div class="cta">
-    <a class="btn primary" href="#work">Selected work</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn ghost" href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn ghost" href="mailto:prasadshinde5@gmail.com">Email</a>
+  <div>
+    <div class="eyebrow">Product Manager · Boston, MA</div>
+    <h1>PM by trade,<br><span class="grad">builder by habit.</span></h1>
+    <p class="tag">Products, data, and agents with guardrails.</p>
+    <p class="sub">I turn ambiguous problems into clear requirements, strategy documents, and cross-functional alignment — the PRDs and user stories that drive execution — and use data and competitive research to inform roadmap decisions. When a claim needs proof, I build it myself.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">Read the case studies</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <div class="gatecard reveal">
+    <div class="gate"><div class="post"></div><div class="dot"></div><div class="post"></div></div>
+    <h3>The gate is the product</h3>
+    <p>My signature question for every AI feature: what may it do on its own, and what needs a human yes first? WorthLoop, my job-search agent, filters hard and prepares the packet — then stops. Nothing ships without approval of the exact artifact.</p>
   </div>
 </header>
 
+<div class="stats">
+  <div class="stat reveal"><b data-count="760">0</b><span>tests in WorthLoop's verification suite</span></div>
+  <div class="stat reveal"><b data-count="30" data-suffix="%">0</b><span>portfolio growth in six months at Trainity</span></div>
+  <div class="stat reveal"><b data-count="35" data-suffix="%">0</b><span>task-completion gain, Craigslist redesign</span></div>
+  <div class="stat reveal"><b data-count="50" data-suffix="k+">0</b><span>rows analyzed for product decisions</span></div>
+</div>
+
+<div class="marquee"><div>PRDs<b>·</b>Roadmaps<b>·</b>Competitive research<b>·</b>Agent evaluation<b>·</b>Human-in-the-loop design<b>·</b>SQL &amp; analytics<b>·</b>UX research<b>·</b>Acceptance criteria<b>·</b>PRDs<b>·</b>Roadmaps<b>·</b>Competitive research<b>·</b>Agent evaluation<b>·</b>Human-in-the-loop design<b>·</b>SQL &amp; analytics<b>·</b>UX research<b>·</b>Acceptance criteria<b>·</b></div></div>
+
 <section id="work">
-  <h2>Selected <span>work</span></h2>
-  <div class="grid">
-    <div class="card"><h3>WorthLoop</h3><p>A job-search agent that filters postings, prepares an application packet, and releases it only after a human approves that exact packet — bound to its content hash. Built over six assignments: 760 tests, a sealed held-out evaluation, five deliberate failure cases, and a controlled failure caught at the gate and recovered.</p><p class="meta">Python · MCP · Claude</p><p style="margin-top:10px"><a href="https://github.com/prasadshinde5/worthloop" target="_blank" rel="noopener">Repository →</a> &nbsp;<a href="https://youtu.be/6eeJt8JjYx0" target="_blank" rel="noopener">Demo →</a></p></div>
-    <div class="card"><h3>Helix Insights</h3><p>Competitive-intelligence dashboard for MedTech product managers: FDA 510(k) approvals and clinical-trials monitoring with multi-factor threat scoring.</p><p class="meta">Python · Streamlit</p><p style="margin-top:10px"><a href="https://helix-insights.streamlit.app/" target="_blank" rel="noopener">Live dashboard →</a> &nbsp;<a href="https://github.com/prasadshinde5/helix-insights-app" target="_blank" rel="noopener">Repository →</a></p></div>
-    <div class="card"><h3>Gaming Community Hub</h3><p>PRD case study for a cross-game social hub — competitor benchmarking and success metrics (+10% DAU, +10% ARPU).</p><p class="meta">Product strategy</p><p style="margin-top:10px"><a href="https://drive.google.com/file/d/1ONDxSARNi9uAFN_e-kCdQ8fzirMn147_/view?usp=sharing" target="_blank" rel="noopener">Case study →</a></p></div>
-    <div class="card"><h3>Craigslist Redesign</h3><p>UX research and Figma redesign of navigation and UI; task-completion efficiency up 35% in usability testing.</p><p class="meta">Figma · UX research</p><p style="margin-top:10px"><a href="https://www.figma.com/design/jnvIOGNln11kPjmBZ48PEf/Craigslist-mobile-app-revamp?node-id=0-1&t=HyKujAi64ECc3GnK-1" target="_blank" rel="noopener">Prototype →</a></p></div>
-    <div class="card"><h3>COVID-19 SQL Exploration</h3><p>Data exploration with joins, CTEs, temp tables, window functions, views, and type conversions.</p><p class="meta">SQL</p><p style="margin-top:10px"><a href="https://github.com/prasadshinde5/covid19-sql-exploration" target="_blank" rel="noopener">Repository →</a></p></div>
+  <h2>Case <span>studies</span></h2>
+  <p class="lede">How I make decisions: the problem, the options I rejected, what I chose, and the number that moved.</p>
+  <div class="cases">
+    <article class="case reveal">
+      <div><div class="kicker">AI Product · Agent Design</div><h3>WorthLoop</h3><p class="result">760 tests · sealed evaluation · controlled failure caught at the gate</p>
+      <div class="links"><a href="https://github.com/prasadshinde5/worthloop" target="_blank" rel="noopener">Repository →</a><a href="https://youtu.be/6eeJt8JjYx0" target="_blank" rel="noopener">Demo →</a></div></div>
+      <dl>
+        <div><dt>Problem</dt><dd>Job-search agents auto-apply at scale. The failure mode isn't a bad filter — it's an agent submitting something a human never approved, with claims nobody checked.</dd></div>
+        <div><dt>Decision</dt><dd>Filter and gate, never auto-apply. The agent watches boards, scores postings against a written contract, and prepares an application packet whose every claim cites a source field. Release requires a human approving that exact packet, bound to its content hash, through a separate non-agentic command.</dd></div>
+        <div><dt>How I knew it worked</dt><dd>Predictions written before runs. A sealed held-out set labeled blind. Five deliberate failure cases — including “prefers 5+ years” vs. required years. A controlled failure planted on purpose, caught at the gate, recovered cleanly.</dd></div>
+      </dl>
+    </article>
+    <article class="case reveal">
+      <div><div class="kicker">Competitive Intelligence</div><h3>Helix Insights</h3><p class="result">Live dashboard · FDA + clinical-trials monitoring</p>
+      <div class="links"><a href="https://helix-insights.streamlit.app/" target="_blank" rel="noopener">Live dashboard →</a><a href="https://github.com/prasadshinde5/helix-insights-app" target="_blank" rel="noopener">Repository →</a></div></div>
+      <dl>
+        <div><dt>Problem</dt><dd>MedTech PMs track competitor moves across FDA 510(k) approvals and ClinicalTrials.gov by hand — slow, and easy to miss the signal that matters.</dd></div>
+        <div><dt>Decision</dt><dd>One dashboard that watches both sources and scores threat multi-factor, so a PM sees what changed and why it matters in one glance instead of two registries.</dd></div>
+        <div><dt>Result</dt><dd>Shipped and live — the same competitive-research muscle I used benchmarking CNAPP and AI workload security at RoonCyber.</dd></div>
+      </dl>
+    </article>
+    <article class="case reveal">
+      <div><div class="kicker">Growth · Analytics</div><h3>Trainity</h3><p class="result">+30% portfolio in six months · reporting time −30%</p></div>
+      <dl>
+        <div><dt>Problem</dt><dd>Six training programs, three teams, no shared view of what was working.</dd></div>
+        <div><dt>Decision</dt><dd>Align Engineering, Design, and Marketing on one roadmap; prototype in Figma from user feedback before building; let usage data — 50,000+ rows in SQL/Tableau — arbitrate priorities.</dd></div>
+        <div><dt>Result</dt><dd>Portfolio expanded 30% in six months, reporting time cut 30%, usability and course completion up 10%.</dd></div>
+      </dl>
+    </article>
+    <article class="case reveal">
+      <div><div class="kicker">UX Research · Redesign</div><h3>Craigslist, rethought</h3><p class="result">+35% task-completion efficiency in usability testing</p>
+      <div class="links"><a href="https://www.figma.com/design/jnvIOGNln11kPjmBZ48PEf/Craigslist-mobile-app-revamp?node-id=0-1&t=HyKujAi64ECc3GnK-1" target="_blank" rel="noopener">Prototype →</a></div></div>
+      <dl>
+        <div><dt>Problem</dt><dd>Powerful inventory buried under visual clutter; navigation fought the user.</dd></div>
+        <div><dt>Decision</dt><dd>Research first, then redesign navigation and UI in Figma around the tasks people actually came to finish.</dd></div>
+        <div><dt>Result</dt><dd>Task-completion efficiency up 35% in usability testing.</dd></div>
+      </dl>
+    </article>
+    <article class="case reveal">
+      <div><div class="kicker">Product Strategy · PRD</div><h3>Gaming Community Hub</h3><p class="result">Success metrics defined: +10% DAU · +10% ARPU</p>
+      <div class="links"><a href="https://drive.google.com/file/d/1ONDxSARNi9uAFN_e-kCdQ8fzirMn147_/view?usp=sharing" target="_blank" rel="noopener">Case study →</a></div></div>
+      <dl>
+        <div><dt>Problem</dt><dd>Players' social graph is split across games; no single home for friends, feed, and challenges.</dd></div>
+        <div><dt>Decision</dt><dd>Authored the PRD for a cross-game social hub, benchmarking competitors and defining success metrics before a line of code.</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How I <span>work</span></h2>
+  <p class="lede">Four habits that show up in every project above.</p>
+  <div class="how">
+    <div class="step reveal"><div class="n">01</div><h3>Write the contract first</h3><p>Requirements, acceptance criteria, and success metrics before building — so “done” is checkable, not vibes.</p></div>
+    <div class="step reveal"><div class="n">02</div><h3>Predict before you run</h3><p>Expectations and confidence written down before the test, so results can actually surprise me — and teach me.</p></div>
+    <div class="step reveal"><div class="n">03</div><h3>Design the gate</h3><p>For anything automated: what it may do alone, what needs a human yes, and what happens when it fails.</p></div>
+    <div class="step reveal"><div class="n">04</div><h3>Show the number</h3><p>Every claim carries its evidence — a metric, a sealed evaluation, a test count. No number, no claim.</p></div>
   </div>
 </section>
 
 <section id="experience">
   <h2>Experience &amp; <span>education</span></h2>
   <div class="timeline">
-    <div class="job"><h3>M.S. Information Systems</h3><div class="where">Northeastern University, Boston</div><div class="when">Dec 2026 · GPA 3.77</div><p>Coursework spanning application engineering, business analysis, UX design and testing, software quality, and prompt engineering &amp; agentic AI.</p></div>
-    <div class="job"><h3>Product Management Intern</h3><div class="where">RoonCyber Inc.</div><div class="when">Jan – Aug 2026</div><p>PRDs, epics, user stories, and acceptance criteria for a Runtime CNAPP with AI workload protection. Competitor benchmarking across CNAPP and AI workload security, customer-feedback analysis, and end-to-end feature validation before launch.</p></div>
-    <div class="job"><h3>Teaching Assistant</h3><div class="where">Northeastern University</div><div class="when">Sep – Dec 2025</div><p>Instruction and written feedback for 30+ graduate students; led design-thinking and problem-solving sessions.</p></div>
-    <div class="job"><h3>Analytics Product Manager</h3><div class="where">Trainity</div><div class="when">Sep 2022 – Jan 2024</div><p>Shaped strategy with Engineering, Design, and Marketing across six training programs — portfolio up 30% in six months. Analyzed 50,000+ rows in SQL/Tableau, cutting reporting time 30%; Figma prototypes lifted usability and completion 10%.</p></div>
-    <div class="job"><h3>B.E. Computer Science</h3><div class="where">University of Mumbai</div><div class="when">2018 – 2021</div></div>
+    <div class="job reveal"><div class="when">Dec 2026</div><div><h3>M.S. Information Systems</h3><div class="where">Northeastern University, Boston · GPA 3.77</div><p>Application engineering, business analysis, UX design and testing, software quality, prompt engineering &amp; agentic AI.</p></div></div>
+    <div class="job reveal"><div class="when">Jan – Aug 2026</div><div><h3>Product Management Intern</h3><div class="where">RoonCyber Inc.</div><p>PRDs, epics, user stories, and acceptance criteria for a Runtime CNAPP with AI workload protection. Competitor benchmarking, customer-feedback analysis, end-to-end feature validation before launch.</p></div></div>
+    <div class="job reveal"><div class="when">Sep – Dec 2025</div><div><h3>Teaching Assistant</h3><div class="where">Northeastern University</div><p>Instruction and written feedback for 30+ graduate students; design-thinking and problem-solving sessions.</p></div></div>
+    <div class="job reveal"><div class="when">Sep 2022 – Jan 2024</div><div><h3>Analytics Product Manager</h3><div class="where">Trainity</div><p>Six training programs with Engineering, Design, and Marketing. Portfolio +30% in six months; 50,000+ rows analyzed; reporting time −30%.</p></div></div>
+    <div class="job reveal"><div class="when">2018 – 2021</div><div><h3>B.E. Computer Science</h3><div class="where">University of Mumbai</div></div></div>
   </div>
 </section>
 
@@ -101,10 +196,29 @@ footer a{color:var(--accent);text-decoration:none}
   </div>
 </section>
 
+<div class="bigcta reveal">
+  <h2>Let's build products<br>people can <span style="color:var(--teal)">trust.</span></h2>
+  <div class="cta" style="justify-content:center">
+    <a class="btn primary" href="mailto:prasadshinde5@gmail.com">prasadshinde5@gmail.com</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+
 <footer>
-  <p>Open to product management and AI product roles. <a href="mailto:prasadshinde5@gmail.com">prasadshinde5@gmail.com</a> · <a href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a></p>
-  <p style="margin-top:10px"><em>Quietly becoming.</em></p>
+  <p>Prasad Shinde · Boston, MA · <a href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p style="margin-top:8px"><em>Quietly becoming.</em></p>
 </footer>
 </div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const end=+e.target.dataset.count,suf=e.target.dataset.suffix||'',t0=performance.now();
+  const tick=t=>{const p=Math.min((t-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script>
 </body>
 </html>
