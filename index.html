@@ -1,13 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/portfolio-prasad/favicon.ico" />
-    <title>Prasad Shinde | Product Portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prasad Shinde — PM by trade, builder by habit</title>
+<meta name="description" content="Prasad Shinde: product manager turning ambiguous problems into clear requirements, strategy, and products people trust. Products, data, and agents with guardrails.">
+<style>
+:root{--bg:#0b1020;--bg2:#101a33;--card:#111c36;--line:#22335c;--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--teal:#2dd4bf;--indigo:#a5b4fc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:linear-gradient(135deg,var(--bg),var(--bg2) 55%,#0a2e35);color:var(--text);line-height:1.6;min-height:100vh}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:700;font-size:1.1rem}.logo span{color:var(--teal)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:64px 0 48px}
+.gate{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.post{width:5px;height:64px;border-radius:3px;background:linear-gradient(var(--accent),var(--teal))}
+.dot{width:26px;height:26px;border:5px solid var(--teal);border-radius:50%;position:relative;animation:pulse 3s ease-in-out infinite}
+.dot::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--accent)}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.55}}
+h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.12}
+.tag{font-size:clamp(1.15rem,3vw,1.5rem);color:var(--indigo);margin:14px 0 18px}
+.sub{color:var(--muted);max-width:640px}
+.bar{width:180px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--teal));margin-top:30px;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{0%,100%{width:180px}50%{width:260px}}
+.cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--teal));color:#06202b}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+section{padding:40px 0}
+h2{font-size:1.6rem;margin-bottom:22px}h2 span{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.card .meta{margin-top:14px;font-size:.85rem;color:var(--indigo)}
+.card a{color:var(--accent);text-decoration:none;font-weight:600;font-size:.9rem}
+.timeline{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:28px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+.job h3{font-size:1.1rem}.job .where{color:var(--indigo);font-size:.95rem}
+.job .when{color:var(--muted);font-size:.88rem;margin-bottom:6px}
+.job p{color:var(--muted);font-size:.96rem;max-width:680px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:.9rem;color:var(--muted)}
+footer{padding:44px 0 56px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line);margin-top:24px}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">Prasad<span>.</span>Shinde</div>
+  <div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="mailto:prasadshinde5@gmail.com">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="gate"><div class="post"></div><div class="dot"></div><div class="post"></div></div>
+  <h1>PM by trade,<br>builder by habit.</h1>
+  <p class="tag">Products, data, and agents with guardrails.</p>
+  <p class="sub">I turn ambiguous problems into clear requirements, strategy documents, and cross-functional alignment — the PRDs and user stories that drive execution — and use data and competitive research to inform roadmap decisions. When a claim needs proof, I build it myself.</p>
+  <div class="bar"></div>
+  <div class="cta">
+    <a class="btn primary" href="#work">Selected work</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="mailto:prasadshinde5@gmail.com">Email</a>
+  </div>
+</header>
+
+<section id="work">
+  <h2>Selected <span>work</span></h2>
+  <div class="grid">
+    <div class="card"><h3>WorthLoop</h3><p>A job-search agent that filters postings, prepares an application packet, and releases it only after a human approves that exact packet — bound to its content hash. Built over six assignments: 760 tests, a sealed held-out evaluation, five deliberate failure cases, and a controlled failure caught at the gate and recovered.</p><p class="meta">Python · MCP · Claude</p><p style="margin-top:10px"><a href="https://github.com/prasadshinde5/worthloop" target="_blank" rel="noopener">Repository →</a> &nbsp;<a href="https://youtu.be/6eeJt8JjYx0" target="_blank" rel="noopener">Demo →</a></p></div>
+    <div class="card"><h3>Helix Insights</h3><p>Competitive-intelligence dashboard for MedTech product managers: FDA 510(k) approvals and clinical-trials monitoring with multi-factor threat scoring.</p><p class="meta">Python · Streamlit</p><p style="margin-top:10px"><a href="https://helix-insights.streamlit.app/" target="_blank" rel="noopener">Live dashboard →</a> &nbsp;<a href="https://github.com/prasadshinde5/helix-insights-app" target="_blank" rel="noopener">Repository →</a></p></div>
+    <div class="card"><h3>Gaming Community Hub</h3><p>PRD case study for a cross-game social hub — competitor benchmarking and success metrics (+10% DAU, +10% ARPU).</p><p class="meta">Product strategy</p><p style="margin-top:10px"><a href="https://drive.google.com/file/d/1ONDxSARNi9uAFN_e-kCdQ8fzirMn147_/view?usp=sharing" target="_blank" rel="noopener">Case study →</a></p></div>
+    <div class="card"><h3>Craigslist Redesign</h3><p>UX research and Figma redesign of navigation and UI; task-completion efficiency up 35% in usability testing.</p><p class="meta">Figma · UX research</p><p style="margin-top:10px"><a href="https://www.figma.com/design/jnvIOGNln11kPjmBZ48PEf/Craigslist-mobile-app-revamp?node-id=0-1&t=HyKujAi64ECc3GnK-1" target="_blank" rel="noopener">Prototype →</a></p></div>
+    <div class="card"><h3>COVID-19 SQL Exploration</h3><p>Data exploration with joins, CTEs, temp tables, window functions, views, and type conversions.</p><p class="meta">SQL</p><p style="margin-top:10px"><a href="https://github.com/prasadshinde5/covid19-sql-exploration" target="_blank" rel="noopener">Repository →</a></p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience &amp; <span>education</span></h2>
+  <div class="timeline">
+    <div class="job"><h3>M.S. Information Systems</h3><div class="where">Northeastern University, Boston</div><div class="when">Dec 2026 · GPA 3.77</div><p>Coursework spanning application engineering, business analysis, UX design and testing, software quality, and prompt engineering &amp; agentic AI.</p></div>
+    <div class="job"><h3>Product Management Intern</h3><div class="where">RoonCyber Inc.</div><div class="when">Jan – Aug 2026</div><p>PRDs, epics, user stories, and acceptance criteria for a Runtime CNAPP with AI workload protection. Competitor benchmarking across CNAPP and AI workload security, customer-feedback analysis, and end-to-end feature validation before launch.</p></div>
+    <div class="job"><h3>Teaching Assistant</h3><div class="where">Northeastern University</div><div class="when">Sep – Dec 2025</div><p>Instruction and written feedback for 30+ graduate students; led design-thinking and problem-solving sessions.</p></div>
+    <div class="job"><h3>Analytics Product Manager</h3><div class="where">Trainity</div><div class="when">Sep 2022 – Jan 2024</div><p>Shaped strategy with Engineering, Design, and Marketing across six training programs — portfolio up 30% in six months. Analyzed 50,000+ rows in SQL/Tableau, cutting reporting time 30%; Figma prototypes lifted usability and completion 10%.</p></div>
+    <div class="job"><h3>B.E. Computer Science</h3><div class="where">University of Mumbai</div><div class="when">2018 – 2021</div></div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <h2>Toolkit</h2>
+  <div class="chips">
+    <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Java</span><span class="chip">Figma</span><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Streamlit</span><span class="chip">MCP</span><span class="chip">Claude</span><span class="chip">Git</span><span class="chip">Agile / Scrum</span>
+  </div>
+</section>
+
+<footer>
+  <p>Open to product management and AI product roles. <a href="mailto:prasadshinde5@gmail.com">prasadshinde5@gmail.com</a> · <a href="https://www.linkedin.com/in/prasadshinde5/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/prasadshinde5" target="_blank" rel="noopener">GitHub</a></p>
+  <p style="margin-top:10px"><em>Quietly becoming.</em></p>
+</footer>
+</div>
+</body>
 </html>
